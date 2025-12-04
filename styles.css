@@ -1,0 +1,202 @@
+body{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: bisque;
+}
+header {
+    padding: 20px 50px;
+    background-color: rgba(129, 129, 129, 0.2);
+    color: #000000;
+    margin-bottom: 10px;
+
+}
+
+
+.ctn {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 30px;
+    box-shadow: 0 4px 32px rgba(173, 165, 165, 0.08);
+    padding: 32px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.main-ctn{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    gap: 12px;
+}
+
+
+.main-ctn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 48px;
+}
+
+.hero-left {
+    width: 54%;
+}
+
+.hero-left h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.hero-left p {
+    color: #595959;
+    margin-bottom: 24px;
+}
+
+.pet-types img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-right: 4px;
+    border: 2px solid #eee;
+}
+
+.search-bar {
+    margin-top: 18px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.search-bar button, .search-btn {
+    background: #B6D634;
+    color: #fff;
+    border: none;
+    padding: 7px 16px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.search-bar input[type="text"] {
+    border: 1px solid #000000;
+    border-radius: 7px;
+    padding: 7px 12px;
+    width: 120px;
+}
+
+.hero-right img {
+    width: 380px;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 18px;
+    background: #FFB3A7;
+}
+
+.services-section {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    gap: 16px;
+}
+
+.service-card {
+    background: #fff;
+    padding: 26px 18px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+    min-width: 160px;
+    border-radius: 20px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.service-card.boarding {
+    background: #D1FFB0;
+}
+
+.service-card.veterinary {
+    background: #CFF3FF;
+}
+
+.service-card.live-video {
+    background: #FFE1DA;
+}
+
+.service-card.training {
+    background: #DACFFF;
+}
+
+.service-card.grooming {
+    background: #CFFFEF;
+}
+
+.service-card h2 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.service-card p {
+    font-size: 1rem;
+    color: #636363;
+}
+
+
+
+
+button{
+    background-color: rgba(63, 61, 61, 0); 
+    color: white;
+    border: none;
+    padding: 5px 5px;
+    transition: background-color 0.3s ease;
+
+}
+button:hover {
+    background-color: rgba(96, 92, 92, 0.447);
+    transform: scale(1.2); 
+    box-shadow: 0 4px 8px rgba(9, 0, 0, 1); 
+    cursor: pointer;
+}
+
+
+button:hover {
+    background-color: rgba(96, 92, 92, 0.447);/color baad me decide karna bur ka/
+    transform: scale(1.05); 
+    box-shadow: 0 4px 8px rgba(9, 0, 0, 1); 
+}
+
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+   
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.head{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+

@@ -1,0 +1,33 @@
+html{
+    background-color: orange;
+    text-align: center;
+    margin-top: 5%;
+    margin-right: 7%;
+    margin-left: 7%;
+    margin-bottom: 7%;
+
+}
+p{
+    font-size: 25px;
+    color: white;
+    text-decoration: wavy;
+}
+h1{
+    font-size: 60px;
+}
+footer{
+    text-align: left;
+    justify-items: baseline;
+    align-items: baseline;
+}
+.parent{
+    height: 21px;
+    width: 100px;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 12px;
+    padding: 6px;
+    margin-left: 80%;
+    margin-bottom: 3%;
+    
+}

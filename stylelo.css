@@ -1,0 +1,88 @@
+html{
+    background-color: #266e4b;
+height: 100%;
+width: 100%;
+ align-items: center;
+justify-content: center; 
+display: flex;
+
+background-image: url("backgroundlogin.jpg");
+background-size: cover;
+background-repeat: no-repeat;
+}
+ body{
+    
+ 
+    
+     display: grid; 
+}
+#parent{
+  margin-top: 150px;
+     height: 500px;
+    width: 800px; 
+    grid-template-columns: 1fr 1fr;
+    gap: 0px;
+  display: flex;
+  display: grid;
+    padding: 0px;
+    border: 1px solid black;
+}
+.child{
+   
+    border: 1px solid black;
+     background-color: white; 
+    height: 100%;
+    text-align: center;
+    color: white;
+
+}
+
+
+.child2{
+  background-color: #F9D199;
+ 
+  background-size: 110%;
+  background-repeat: no-repeat;
+justify-content: end;
+}
+ 
+.divider{
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 20px;
+}
+
+.divider hr{
+  flex: 1;
+  border: none;
+  border-top: 1px solid #ccc;
+}
+.divider span{
+  padding: 0 10px;
+  font-size: 14px ;
+  color: black;
+}
+h1{
+  color: #267617;
+
+}
+img{
+ position: relative;
+ 
+}
+
+
+button{
+  background-color: black;
+  color: white;
+}
+#forget{
+  text-align: right;
+}
+p{
+  color: white;
+}
+form{
+margin: 10px;
+}

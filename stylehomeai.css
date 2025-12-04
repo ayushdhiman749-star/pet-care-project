@@ -1,0 +1,197 @@
+/* ---------- IMPORT GOOGLE FONT ---------- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* ---------- GLOBAL RESET ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* ---------- BACKGROUND IMAGE ---------- */
+body {
+    background-image: url("care.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #333;
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 40px;
+    height: 80px;
+
+    /* Cute pastel transparent theme */
+    background: rgba(255, 247, 233, 0.6); /* Cream pastel */
+    backdrop-filter: blur(10px);
+    border-bottom: 3px solid #FFBDE6; /* Soft pink underline */
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 600;
+    color: #AEE2FF; /* Baby blue */
+    text-decoration: none;
+}
+
+/* ---------- NAVIGATION LINKS ---------- */
+.nav-links {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav {
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 500;
+    color: #444;
+    transition: 0.3s ease;
+}
+
+.nav:hover {
+    color: #FF7CC2; /* Cute pink hover */
+    transform: translateY(-2px);
+}
+
+/* ---------- SEARCH + BUTTONS ---------- */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.search {
+    padding: 8px 14px;
+    border-radius: 12px;
+    border: 2px solid #AEE2FF;
+    background: white;
+    outline: none;
+}
+
+/* ---------- LOGIN BUTTON ---------- */
+.login-button {
+    background: #FFBDE6; /* Pink */
+    border: none;
+    border-radius: 20px;
+    padding: 8px 18px;
+
+    font-weight: bold;
+    font-size: 16px;
+    color: white;
+
+    box-shadow: 0px 4px 10px rgba(255, 182, 210, 0.6);
+    transition: 0.3s ease;
+}
+
+.login-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 7px 16px rgba(255, 182, 210, 0.8);
+}
+
+.login-button a {
+    color: white;
+    text-decoration: none;
+}
+
+/* ---------- HERO TEXT ---------- */
+.hero {
+    margin-top: 60px;
+    text-align: center;
+    font-size: 48px;
+    color: #333;
+    font-weight: 600;
+    text-shadow: 0 3px 6px rgba(0,0,0,0.15);
+    animation: fadeIn 1s ease;
+}
+
+p {
+    max-width: 80%;
+    margin: 20px auto;
+    text-align: center;
+    font-size: 20px;
+    line-height: 28px;
+    animation: fadeIn 1.4s ease;
+}
+
+blockquote {
+    text-align: right;
+    margin-right: 40px;
+    font-size: 18px;
+    font-style: italic;
+    color: #666;
+    animation: fadeIn 1.8s ease;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    margin-top: 120px;
+    padding: 18px;
+    text-align: center;
+
+    background: rgba(255, 214, 165, 0.5); /* Peach pastel */
+    backdrop-filter: blur(6px);
+
+    border-top: 3px solid #AEE2FF;
+    border-radius: 16px 16px 0 0;
+
+    font-weight: 500;
+}
+
+/* ---------- REGISTER BUTTON ---------- */
+.regis-button {
+    background-color: #AEE2FF;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+
+    box-shadow: 0px 4px 10px rgba(150, 210, 255, 0.7);
+    font-size: 17px;
+    transition: 0.3s ease;
+    margin-left: 20px;
+}
+
+.regis-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 7px 16px rgba(150, 210, 255, 0.9);
+}
+
+.regis-button a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ---------- FADE IN ANIMATION ---------- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- RESPONSIVE MOBILE VIEW ---------- */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+        height: auto;
+    }
+
+    .hero {
+        font-size: 34px;
+    }
+
+    p {
+        font-size: 17px;
+    }
+}
